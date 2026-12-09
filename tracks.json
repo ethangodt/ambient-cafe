@@ -1,0 +1,243 @@
+{
+ "music": [
+  {
+   "title": "Lunar Pads",
+   "blurb": "Slow, soft sine pads",
+   "file": "audio/music/01-lunar-pads.mp3",
+   "duration": 539.85,
+   "credit": {
+    "title": "LUNAR PADS (B Minor)",
+    "author": "kevinvalenzuela00",
+    "url": "https://freesound.org/people/kevinvalenzuela00/sounds/362793/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Wandering",
+   "blurb": "Calm, drifting synth ambient",
+   "file": "audio/music/02-wandering.mp3",
+   "duration": 247.85,
+   "credit": {
+    "title": "Wandering",
+    "author": "Andrewkn",
+    "url": "https://freesound.org/people/Andrewkn/sounds/455855/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Phase Piano",
+   "blurb": "Two piano loops slipping in and out of sync",
+   "file": "audio/music/03-phase-piano.mp3",
+   "duration": 228.35,
+   "credit": {
+    "title": "Phase-Shifting Ethereal Piano Loops – Evolving Polyrhythmic Texture at 90 BPM",
+    "author": "bassimat",
+    "url": "https://freesound.org/people/bassimat/sounds/868934/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Dunes",
+   "blurb": "Wide, spacious pads",
+   "file": "audio/music/04-dunes.mp3",
+   "duration": 265.85,
+   "credit": {
+    "title": "Dunes",
+    "author": "Andrewkn",
+    "url": "https://freesound.org/people/Andrewkn/sounds/447511/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Angelic Pad",
+   "blurb": "Gentle new-age pad",
+   "file": "audio/music/05-angelic-pad.mp3",
+   "duration": 434.35,
+   "credit": {
+    "title": "Angelic Pad Loop.wav",
+    "author": "PhonZz",
+    "url": "https://freesound.org/people/PhonZz/sounds/242773/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Space Texture",
+   "blurb": "Airy, slowly evolving texture",
+   "file": "audio/music/06-space-texture.mp3",
+   "duration": 297.85,
+   "credit": {
+    "title": "Ambient Space Texture",
+    "author": "Andrewkn",
+    "url": "https://freesound.org/people/Andrewkn/sounds/474864/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Kalimba Drift",
+   "blurb": "Sparse kalimba and piano over pads",
+   "file": "audio/music/07-kalimba-drift.mp3",
+   "duration": 435.35,
+   "credit": {
+    "title": "Delicate and Slowly Evolving Generative Ambient Soundscape with Kalimba, Piano, Deep Bass and Pads in Fmaj",
+    "author": "bassimat",
+    "url": "https://freesound.org/people/bassimat/sounds/867839/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Road in the Forest",
+   "blurb": "Warm pad with distant piano",
+   "file": "audio/music/08-road-in-the-forest.mp3",
+   "duration": 422.35,
+   "credit": {
+    "title": "Road In The Forest",
+    "author": "Andrewkn",
+    "url": "https://freesound.org/people/Andrewkn/sounds/439553/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Ultimate Relaxation",
+   "blurb": "Slow chords over a held drone",
+   "file": "audio/music/09-ultimate-relaxation.mp3",
+   "duration": 426.85,
+   "credit": {
+    "title": "ultimate relaxation",
+    "author": "PhonZz",
+    "url": "https://freesound.org/people/PhonZz/sounds/263467/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Brown Noise",
+   "blurb": "Deep, steady, soft",
+   "file": "audio/music/10-brown-noise.mp3",
+   "duration": 419.85,
+   "credit": {
+    "note": "Synthesized for this project (public domain)."
+   }
+  }
+ ],
+ "chatter": [
+  {
+   "title": "Coffee Shop",
+   "blurb": "Small café, cups and quiet talk",
+   "file": "audio/chatter/01-coffee-shop.mp3",
+   "duration": 289.85,
+   "credit": {
+    "title": "coffee shop ambience",
+    "author": "waweee",
+    "url": "https://freesound.org/people/waweee/sounds/370973/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Busy Restaurant",
+   "blurb": "Packed dining room, plates and voices",
+   "file": "audio/chatter/02-busy-restaurant.mp3",
+   "duration": 207.35,
+   "credit": {
+    "title": "Overcrowded busy restaurant.wav",
+    "author": "dersinnsspace",
+    "url": "https://freesound.org/people/dersinnsspace/sounds/424974/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "University Canteen",
+   "blurb": "Students at the lunch rush",
+   "file": "audio/chatter/03-university-canteen.mp3",
+   "duration": 441.85,
+   "credit": {
+    "title": "Busy cafeteria environment in university at noon - Ambient",
+    "author": "lastraindrop",
+    "url": "https://freesound.org/people/lastraindrop/sounds/736730/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "São Paulo Restaurant",
+   "blurb": "Steady restaurant murmur",
+   "file": "audio/chatter/04-sao-paulo-restaurant.mp3",
+   "duration": 414.85,
+   "credit": {
+    "title": "Restaurant Ambience",
+    "author": "missionariojose",
+    "url": "https://freesound.org/people/missionariojose/sounds/257515/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Indian Coffee House",
+   "blurb": "Old-school coffeehouse hum",
+   "file": "audio/chatter/05-indian-coffee-house.mp3",
+   "duration": 405.35,
+   "credit": {
+    "title": "Indian Coffeehouse.aif",
+    "author": "bashrambali",
+    "url": "https://freesound.org/people/bashrambali/sounds/386005/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Beer Hall",
+   "blurb": "Quiet Berlin beerhouse",
+   "file": "audio/chatter/06-beer-hall.mp3",
+   "duration": 414.85,
+   "credit": {
+    "title": "Berlin - restaurant :  beerhouse - quiet - with chatter.wav",
+    "author": "dbspin",
+    "url": "https://freesound.org/people/dbspin/sounds/396681/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Airport Café",
+   "blurb": "Upstairs cafeteria, low ceiling",
+   "file": "audio/chatter/07-airport-cafe.mp3",
+   "duration": 375.35,
+   "credit": {
+    "title": "cafetería planta alta.wav",
+    "author": "Soojay",
+    "url": "https://freesound.org/people/Soojay/sounds/319098/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Campus Terrace",
+   "blurb": "Outdoor café at a university",
+   "file": "audio/chatter/08-campus-terrace.mp3",
+   "duration": 293.85,
+   "credit": {
+    "title": "Outdoor cafe in university",
+    "author": "Splifffy",
+    "url": "https://freesound.org/people/Splifffy/sounds/260945/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Works Canteen",
+   "blurb": "Factory cafeteria at lunch",
+   "file": "audio/chatter/09-works-canteen.mp3",
+   "duration": 450.35,
+   "credit": {
+    "title": "WT-INT-Cafeteria-002",
+    "author": "Dani_S.T.",
+    "url": "https://freesound.org/people/Dani_S.T./sounds/738887/",
+    "license": "CC0"
+   }
+  },
+  {
+   "title": "Fast-Food Hall",
+   "blurb": "Large, busy crowd",
+   "file": "audio/chatter/10-fast-food-hall.mp3",
+   "duration": 428.35,
+   "credit": {
+    "title": "cafe mcdonalds in russia",
+    "author": "KEDR_SFX",
+    "url": "https://freesound.org/people/KEDR_SFX/sounds/332396/",
+    "license": "CC0"
+   }
+  }
+ ]
+}

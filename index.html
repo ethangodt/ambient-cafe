@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ambient Café</title>
+  <meta name="description" content="Endless ambient music and café chatter, with a crossfader between them.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e8b87a'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%2314110f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <main>
+    <header>
+      <h1>Ambient Café</h1>
+      <p class="sub">Endless ambient music on one side, endless room chatter on the other.</p>
+    </header>
+
+    <section class="console">
+      <button id="play" class="play" type="button" aria-label="Play" disabled>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+      </button>
+
+      <div class="fader">
+        <div class="ends">
+          <div class="end"><span class="lab">Music</span><span class="now" id="music-now"></span></div>
+          <div class="end right"><span class="lab">Chatter</span><span class="now" id="chatter-now"></span></div>
+        </div>
+        <input id="mix" class="mix" type="range" min="0" max="100" step="1" value="50" aria-label="Mix between music and chatter">
+        <div class="vol">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/></svg>
+          <input id="vol" type="range" min="0" max="100" step="1" value="80" aria-label="Volume">
+        </div>
+      </div>
+    </section>
+
+    <section class="lists">
+      <div>
+        <h2>Music</h2>
+        <ol id="music-list" class="tracklist"></ol>
+      </div>
+      <div>
+        <h2>Chatter</h2>
+        <ol id="chatter-list" class="tracklist"></ol>
+      </div>
+    </section>
+
+    <details class="credits">
+      <summary>Credits &amp; licenses</summary>
+      <p>Every track loops forever with a 12-second crossfade, and switching tracks crossfades too. Recordings come from
+        <a href="https://freesound.org" target="_blank" rel="noopener">Freesound</a> and are released under CC0 (public domain).
+        They were trimmed and loudness-matched for this page.</p>
+      <ul id="credits-list"></ul>
+    </details>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
